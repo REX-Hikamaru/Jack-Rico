@@ -118,17 +118,46 @@
         <strong>お一人様につき880円（税込）</strong>がかかります。
       </div>
   </main>
-
+ <!-- お問い合わせ（電話のみ） -->
   <div class="menu-contact-bar">
     <p class="menu-contact-text">ご不明な点はお電話にてお問い合わせください</p>
-    <a href="tel:090-6366-0188" class="menu-contact-phone">
-      📞 090-6366-0188
-    </a>
-    <p class="phone-note phone-note--light">※営業電話はお断りしております</p>
+    <a href="tel:090-6366-0188" class="menu-contact-phone" aria-label="電話でお問い合わせ：090-6366-0188">📞 090-6366-0188</a>
+    <p class="footer-phone-note">※営業電話はお断りしております</p>
+
+    <div class="menu-practical-notes" aria-label="ご利用時のお願い事項">
+      <h3>■お願い事項</h3>
+      <ul>
+        <li>出張トリミング、付添いトリミングについての詳細は、<a href="travel.html">出張トリミング</a>・<a href="trimming.html">付添いトリミング</a>のページをご覧ください。</li>
+        <li>キャンセル・変更が多い方は、直近5日以内のご予約のみとさせていただきます。</li>
+        <li>お支払いは、現金もしくはクレジットカード払いにてお願いいたします。</li>
+      </ul>
+
+      <div class="parking-info">
+        <strong>広小路通側から2台目と3台目のみが利用可能</strong>
+        <div class="parking-hours">
+          <span>【利用可能時間】</span>
+          <ul>
+            <li>月・火・水・金・土・・・12:15～16:45</li>
+            <li>木・・・終日</li>
+            <li>日・祝日・・・12:15～終日</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="visit-notes">
+        <p class="visit-note-title">2027.1～</p>
+        <ul>
+          <li>マーキング癖のある子や、トイレシート以外で排泄をしてしまう子は、マナーベルトまたはマナーパンツの着用をお願い致します。</li>
+          <li>暴れる子、咬みつく子、立てない子、見えない子等は、事故に繋がらないよう付添いトリミングをご利用いただき、飼い主様に保定をお願いします。</li>
+          <li>お車でお越しの方は、兼松動物病院駐車場（4台スペース中の2台）をご利用いただけますが、下記時間帯に限ります。ご予約をお取りになる際には、利用可能時間を必ずご確認ください。万が一空きがない場合は、お手数ですが近くのコインパーキングをご利用ください。</li>
+        </ul>
+      </div>
+    </div>
   </div>
 
-  <footer class="footer">
+  <footer class="footer" role="contentinfo">
     <div class="footer-logo">Jack <span class="footer-amp">&amp;</span> Rico</div>
+
     <p>TEL：090-6366-0188</p>
     <p class="footer-phone-note">※営業電話はお断りしております</p>
     <p class="footer-copy">© 2024 Jack &amp; Rico All rights reserved.</p>
@@ -136,13 +165,13 @@
 
   <nav class="bottom-nav" aria-label="モバイルナビゲーション">
     <ul>
-      <li><a href="index.html" class="bnav-link"><span class="bnav-icon">🏠</span><span>ホーム</span></a></li>
-      <li><a href="menu.html" class="bnav-link"><span class="bnav-icon">🐾</span><span>メニュー</span></a></li>
-      <li><a href="info.html" class="bnav-link"><span class="bnav-icon">📍</span><span>店舗情報</span></a></li>
-      <li><a href="tel:090-6366-0188" class="bnav-link"><span class="bnav-icon">📞</span><span>電話</span></a></li>
+      <li><a href="index.html" class="bnav-link"><span class="bnav-icon" aria-hidden="true">🏠</span><span>ホーム</span></a></li>
+      <li><a href="menu.html" class="bnav-link active"><span class="bnav-icon" aria-hidden="true">🐾</span><span>メニュー</span></a></li>
+      <li><a href="info.html" class="bnav-link"><span class="bnav-icon" aria-hidden="true">📍</span><span>店舗情報</span></a></li>
+      <li><a href="tel:090-6366-0188" class="bnav-link" aria-label="電話をかける"><span class="bnav-icon" aria-hidden="true">📞</span><span>電話</span></a></li>
     </ul>
   </nav>
 
-  <script src="js/main.js"></script>
+  <script src="main.js"></script>
 </body>
 </html>
