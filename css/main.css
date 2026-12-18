@@ -1375,7 +1375,6 @@ body.modal-open { overflow: hidden; }
   .hamburger { display: flex; }
   .bottom-nav { display: block; }
   body { padding-bottom: 70px; }
-  .menu-practical-notes { padding: 14px 12px; font-size: 0.74rem; }
 
   .hero { min-height: 72vh; }
   .hero-title { font-size: 2.8rem; }
