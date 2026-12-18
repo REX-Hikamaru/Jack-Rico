@@ -231,6 +231,10 @@ body {
 }
 .btn-primary:hover { transform: translateY(-3px); box-shadow: 0 10px 28px rgba(224,122,151,0.5); }
 .btn-primary:active { transform: translateY(0); }
+.trimming-page-action {
+  margin-top: 24px;
+  text-align: center;
+}
 
 /* 大きな電話ボタン */
 .btn-tel-large {
